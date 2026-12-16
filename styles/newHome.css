@@ -52,15 +52,11 @@ nav{
     flex: 1;
 }
 
-/* Each project is exactly as wide as its video and sits in the middle of the
-   screen, so the heading, title and description line up with the video's left edge.
-   The width is the full column, but never wider than a 16:9 video that is
-   62% of the screen tall (so the slide still fits on one screen).
-   If you add a video that isn't 16:9, change the 16 / 9 here. */
+/* Each project fills the whole content column, so the video, heading,
+   title and description all share the same left and right edges */
 .project{
     font-size: clamp(0.8em, 2vw, 1em);
-    width: min(100%, calc(62vh * 16 / 9));
-    margin: 0 auto;
+    width: 100%;
 }
 
 .about{

@@ -53,22 +53,24 @@
                 <p class="paragraph">
                     The plan was to have a small laser follow a paper plane through the air. The first version sort of worked. The laser would find the plane, but it was always a step behind. By the time the camera had seen the plane, the model had processed the frame and the servos had moved, the plane was already somewhere else. Reacting faster wasn't going to fix that, so I changed the question. Instead of asking where the plane is, I asked where it's going to be. The laser stopped chasing the plane and started waiting for it.
                 </p>
-            </div>
-        </div>
-        <div class="excerpt">
-            <div class="imageWrapper">
-                <!-- Video of the demo -->
-                <video class="projectImage" src="resources/Planes/aiPlanesDemo.mp4" controls playsinline preload="metadata"></video>
-            </div>
-            <div class="textWrapper">
                 <p class="paragraph">
                     In the end, I built a small robot that could recognize which kind of plane had been thrown and follow it in mid-air.
                 </p>
+            </div>
+            <div class="imageWrapper">
+                <!-- Video of the demo -->
+                <video class="projectImage" src="resources/Planes/aiPlanesDemo.mp4" autoplay muted loop playsinline></video>
             </div>
         </div>
         <div class="excerpt">
             <div class="textWrapper">
                 <h2>In Detail</h2>
+                <div class="imageRow inlineImages">
+                    <!-- 3 pictures of example data -->
+                    <img src="resources/Planes/example_frame.jpg" alt="Example data 1" class="projectImage">
+                    <img src="resources/Planes/example_frame_contour.jpg" alt="Example data 2" class="projectImage">
+                    <img src="resources/Planes/example_frame_masked.jpg" alt="Example data 3" class="projectImage">
+                </div>
                 <p class="paragraph">
                     <strong>Data:</strong> My team and I threw 86 paper planes, split evenly between two designs. We folded them from different colored paper so the model would learn shape rather than color, and threw them from different positions and angles. Every video was taken at 60 frames per second, and then the data was enhanced using filters.
                 </p>
@@ -81,12 +83,6 @@
                 <p class="paragraph">
                     <strong>Moving:</strong> The predicted coordinates are sent over serial to an ESP32, which drives two servo motors, one per axis, with the laser mounted on top. The laser was the "proof" that my model could follow the planes in real time.
                 </p>
-            </div>
-            <div class="imageWrapper imageStack">
-                <!-- 3 pictures of example data -->
-                <img src="resources/Planes/example_frame.jpg" alt="Example data 1" class="projectImage">
-                <img src="resources/Planes/example_frame_contour.jpg" alt="Example data 2" class="projectImage">
-                <img src="resources/Planes/example_frame_masked.jpg" alt="Example data 3" class="projectImage">
             </div>
         </div>
         <div class="excerpt">

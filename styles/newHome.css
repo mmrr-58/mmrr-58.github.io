@@ -9,7 +9,7 @@ html{
 nav{
     position: fixed;
     top: 0;
-    left: 15%;
+    left: 0;
     height: 10vh;
     z-index: 2;
 }
@@ -52,8 +52,15 @@ nav{
     flex: 1;
 }
 
+/* Each project is exactly as wide as its video and sits in the middle of the
+   screen, so the heading, title and description line up with the video's left edge.
+   The width is the full column, but never wider than a 16:9 video that is
+   62% of the screen tall (so the slide still fits on one screen).
+   If you add a video that isn't 16:9, change the 16 / 9 here. */
 .project{
     font-size: clamp(0.8em, 2vw, 1em);
+    width: min(100%, calc(62vh * 16 / 9));
+    margin: 0 auto;
 }
 
 .about{
@@ -68,9 +75,7 @@ nav{
 video{
     display: block;
     width: 100%;
-    max-height: 62vh;
-    object-fit: contain;
-    object-position: left;
+    height: auto;
     margin-bottom: 20px;
 }
 

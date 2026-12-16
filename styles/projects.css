@@ -76,6 +76,14 @@
     margin-bottom: 15vh;
 }
 
+/* A row of images inside a text column, between a heading and its paragraphs.
+   The text column is 60% of the page, so 100% / 0.6 stretches the row
+   across the whole content width while the paragraphs keep their width. */
+.inlineImages{
+    width: calc(100% / 0.6);
+    margin-bottom: 50px;
+}
+
 .imageStack{
     display: flex;
     flex-direction: column;
@@ -138,6 +146,11 @@
 
     .textWrapper{
         flex: 1 1 auto;
+        width: 100%;
+    }
+
+    /* On small screens the text column is already full width */
+    .inlineImages{
         width: 100%;
     }
 

@@ -32,7 +32,11 @@ nav{
     position: sticky;
     top: 0;
     background-color: var(--backgroundColor);
-    width: 70%;
+    /* The background spans the whole window so its edges never line up with
+       an image's edges; the padding keeps the links in the 70% content column */
+    width: 100%;
+    padding: 0 15%;
+    box-sizing: border-box;
     height: 10%;
     margin: 0 auto;
 }

@@ -22,7 +22,7 @@
         <div class="blurFilter"></div>
     </div>
     <div class="content">
-        <div class="hero" id="hero">
+        <section class="hero slide" id="hero">
             <div class="heroLeft">
                 <h1>Marek Roque <img src="resources/tempLogo.png" alt="" class="heroLogo"></h1>
                 <p class="gray">Creative Technology at the University of Twente</p>
@@ -32,67 +32,75 @@
                     I like making things and telling stories.
                 </p>
             </div>
-        </div>
+        </section>
         <div class="projects" id="projects">
-            <h2>Some of my work</h2>
-            <div class="project">
-                <video
-                class="hoverVideo"
-                src="resources/homeFiles/garden.mp4"
-                muted
-                playsinline
-                preload="metadata"></video>
-                <a href="gardenProject.html" class="project">I Just Missed My Friends</a>
-                <p class="gray">Garden, a different kind of relationship manager</p>
-            </div>
-            <div class="project">
-                <video
-                class="hoverVideo"
-                src="resources/homeFiles/aiPlanes.mp4"
-                muted
-                playsinline
-                preload="metadata"></video>
-                <a href="aiPlanes.html" class="project">Machines and Users</a>
-                <p class="gray">Tracking paper planes in real-time</p>
-            </div>
-            <div class="project">
-                <video
-                class="hoverVideo"
-                src="resources/homeFiles/enschede.mp4"
-                muted
-                playsinline
-                preload="metadata"></video>
-                <a href="enschede.html" class="project">Discovering a City</a>
-                <p class="gray">A tourism project for Enschede Promotie</p>
-            </div>
+            <section class="slide">
+                <h2>Some of my work</h2>
+                <div class="project">
+                    <video
+                    class="hoverVideo"
+                    src="resources/homeFiles/garden.mp4"
+                    muted
+                    playsinline
+                    preload="metadata"></video>
+                    <a href="gardenProject.html">I Just Missed My Friends</a>
+                    <p class="gray">Personal Project - Plantitas - iOS app</p>
+                </div>
+            </section>
+            <section class="slide">
+                <div class="project">
+                    <video
+                    class="hoverVideo"
+                    src="resources/homeFiles/aiPlanes.mp4"
+                    muted
+                    playsinline
+                    preload="metadata"></video>
+                    <a href="aiPlanes.html">Machines and Users</a>
+                    <p class="gray">University Project - Hands on AI - Hardware and Software</p>
+                </div>
+            </section>
+            <section class="slide">
+                <div class="project">
+                    <video
+                    class="hoverVideo"
+                    src="resources/homeFiles/enschede.mp4"
+                    muted
+                    playsinline
+                    preload="metadata"></video>
+                    <a href="enschede.html">Discovering a City</a>
+                    <p class="gray">University Project - Client project for Enschede Promotie - UX and Interaction Design</p>
+                </div>
+            </section>
         </div>
-        <div class="about" id="earlyLife">
-            <p>
-                I was born and raised in Mexico, right outside of Mexico City in
-                a small city called 
-                    <span>
-                        <a href="https://en.wikipedia.org/wiki/Cuernavaca">Cuernavaca</a>
-                    </span>.
-                Ever since I was little, I'm been fascinated by
-                technology, and how engineering intersects with product design. 
-            </p>
-        <div class="about" id="moving">
-            <p>
-                I moved to the Netherlands to pursue this passion as a creative
-                technologist at the Univeristy of Twente, where I'm finishing my
-                Bachelor's degree.
-            </p>
-        </div>
-        <div class="about" id="current">
-            <p>
-                I'm also currently working as a Software and Electronics engineer
-                at <span>
-                    <a href="https://www.droneteamtwente.nl/">Drone Team Twente</a>
-                </span>,
-                a student team focused on making humanitarian drones and competing in
-                the UAS Challenge. 
-            </p>
-        </div>
+        <section class="slide aboutSlide" id="earlyLife">
+            <div class="about">
+                <p>
+                    I was born and raised in Mexico, right outside of Mexico City in
+                    a small city called 
+                        <span>
+                            <a href="https://en.wikipedia.org/wiki/Cuernavaca">Cuernavaca</a>
+                        </span>.
+                    Ever since I was little, I'm been fascinated by
+                    technology, and how engineering intersects with product design. 
+                </p>
+            </div>
+            <div class="about" id="moving">
+                <p>
+                    I moved to the Netherlands to pursue this passion as a creative
+                    technologist at the Univeristy of Twente, where I'm finishing my
+                    Bachelor's degree.
+                </p>
+            </div>
+            <div class="about" id="current">
+                <p>
+                    I'm also currently working as a Software and Electronics engineer
+                    at <span>
+                        <a href="https://www.droneteamtwente.nl/">Drone Team Twente</a>
+                    </span>,
+                    a student team focused on making humanitarian drones and competing in
+                    the UAS Challenge. 
+                </p>
+            </div>
             <div class="contact" id="contact">
                 <p>
                 You can email me at
@@ -112,23 +120,24 @@
                 </span>
                 </p>
             </div>
-
-        </div>
-        <div class="otherProjects" id="other">
+        </section>
+        <section class="otherProjects slide" id="other">
             <h2>Other things I've worked on</h2>
             <div class="otherGrid">
                 <div class="otherItem">
-                    <img src="resources/PlayfulIntelligence/saltAndPepperRendered2.png" alt="Playful Intelligence project" class="otherImage">
+                    <a href="playfulIntelligence.html" class="imageLink" tabindex="-1" aria-hidden="true">
+                        <img src="resources/PlayfulIntelligence/saltAndPepperRendered2.png" alt="Playful Intelligence project" class="otherImage">
+                    </a>
                     <a href="playfulIntelligence.html">Playful Intelligence</a>
-                    <p class="gray">Envisioning the near future for children's toys</p>
+                    <p class="gray">University Project - StoryBox - Hardware and Interaction Design</p>
                 </div>
                 <!-- Third slot: copy an .otherItem block here to add another project -->
             </div>
-        </div>
-        <div class="footer">
+        </section>
+        <section class="footer slide">
             <p>I hope you enjoyed your stay</p>
             <p>:)</p>
-        </div>
+        </section>
     </div>
 </body>
 </html>

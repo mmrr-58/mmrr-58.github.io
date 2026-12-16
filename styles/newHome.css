@@ -1,25 +1,46 @@
-:target{
-    scroll-margin-top: 20vh;
+/* Slides: each .slide fills the screen and one scroll moves to the next.
+   The browser does the snapping (CSS scroll snap), no JavaScript needed. */
+html{
+    scroll-snap-type: y mandatory;
 }
-.hero:target{
-    scroll-margin-top: 40vh;
+
+/* On the home page the nav and blur float over the slides
+   instead of taking up space above the first one */
+nav{
+    position: fixed;
+    top: 0;
+    left: 15%;
+    height: 10vh;
+    z-index: 2;
+}
+.progressiveBlurContainer{
+    position: fixed;
+    top: 8vh;
+    height: 10vh;
+    z-index: 1;
 }
 
 .content{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 15rem;
-    width: 80%;
+    width: 70%;
     margin: 0 auto;
 }
 
-.hero{
+.slide{
+    min-height: 100vh;
+    min-height: 100svh;
+    box-sizing: border-box;
+    padding: 12vh 0 6vh;
     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.hero{
     flex-direction: row;
+    align-items: center;
     justify-content: space-between;
-    margin-top: 30vh;
-    margin-bottom: 30vh;
 }
 
 .heroLeft{
@@ -32,7 +53,6 @@
 }
 
 .project{
-    margin-bottom: 150px;
     font-size: clamp(0.8em, 2vw, 1em);
 }
 
@@ -44,13 +64,14 @@
 
 }
 
+/* Keep each project video small enough that its slide fits on one screen */
 video{
+    display: block;
     width: 100%;
+    max-height: 62vh;
+    object-fit: contain;
+    object-position: left;
     margin-bottom: 20px;
-}
-
-.hoverVideo{
-    cursor: pointer;
 }
 
 .heroLogo{
@@ -78,6 +99,15 @@ video{
     margin-bottom: 20px;
 }
 
+/* Clickable image above the title: no underline or arrow like text links have */
+.imageLink{
+    display: block;
+    text-decoration: none;
+}
+.imageLink::after{
+    display: none;
+}
+
 .otherItem p{
     margin-top: 5px;
 }
@@ -89,7 +119,6 @@ video{
     }
 }
 
-/* Space under the smiley so it rests in the bottom third of the screen */
 .footer{
-    padding-bottom: 25vh;
+    justify-content: center;
 }

@@ -2,7 +2,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    width: 80%;
+    width: 70%; /* same width as the home page */
     margin: 0 auto;
 }
 
@@ -30,6 +30,7 @@
     display: flex;
     flex-direction: column;
     flex: 0 0 60%;
+    order: -1; /* text always sits on the left, even when the image comes first in the HTML */
 }
 
 .paragraph{
